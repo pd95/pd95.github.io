@@ -42,6 +42,106 @@
         <article class="download-card">
           <div class="card-heading">
             <div>
+              <h2>Ollama 0.40.5 MLX preview</h2>
+              <span class="build-meta">Published October 16, 2026 &middot; signed and notarized macOS DMG</span>
+            </div>
+            <span class="badge">Archived</span>
+          </div>
+
+          <dl class="details">
+            <div><dt>File</dt><dd>Ollama-0.40.5-54-gdc995cc-mlx-preview-v0.40.5.dmg</dd></div>
+            <div><dt>Size</dt><dd>219.4 MB (219,414,221 bytes)</dd></div>
+            <div><dt>SHA-256</dt><dd><code>7ab91fafd6901dd12d478593a769e1b341b35253d9ca100e1cf13a8ab99124ad</code></dd></div>
+            <div><dt>Upstream</dt><dd>Ollama v0.40.5 @ <code>d919272e5359</code></dd></div>
+            <div><dt>Source</dt><dd><a href="https://github.com/pd95/ollama/tree/integration/mlx-preview-v0.40.5">integration v0.40.5</a> at <a href="https://github.com/pd95/ollama/commit/dc995ccefbbb6eadd922ed71ce6f53829ffdceff">dc995ccefbbb</a></dd></div>
+            <div><dt>Build tag</dt><dd><a href="https://github.com/pd95/ollama/releases/tag/preview%2Fmlx-0.40.5-20261016">preview/mlx-0.40.5-20261016 @ 1dcb6142</a></dd></div>
+            <div><dt>Changes</dt><dd><a href="https://github.com/ollama/ollama/compare/v0.40.5...pd95:ollama:1dcb6142242f14b6d554828e86ec648a395c8518">compare v0.40.5...preview build</a></dd></div>
+            <div>
+              <dt>Highlights</dt>
+              <dd><span class="highlight-groups">
+                  <span class="highlight-group"><span class="highlight-label">Official Ollama v0.40.5</span><span>Light refresh from v0.40.2 with the accepted MLX model and API integrations preserved. Existing model artifacts are unchanged.</span></span>
+                  <span class="highlight-group"><span class="highlight-label">Desktop and API updates</span><span>Includes the Apertus 1.5 image-memory correction, one persisted Command-Q setting, desktop thinking controls, and model-capability discovery. Reconciles upstream custom-tool history with the Responses apply_patch bridge.</span></span>
+                  <span class="highlight-group"><span class="highlight-label">Included MLX preview capabilities</span><span>GPT-OSS, Apertus 1.0 text and Apertus 1.1 Mini runtimes<br>
+                    Gemma 4 and Apertus 1.5 image/audio APIs, Responses namespace tools, custom apply_patch transport, and desktop audio attachments.</span></span>
+              </span></dd>
+            </div>
+          </dl>
+
+          <a class="download-button" href="https://github.com/pd95/ollama/releases/download/preview%2Fmlx-0.40.5-20261016/Ollama-0.40.5-54-gdc995cc-mlx-preview-v0.40.5.dmg">Download DMG</a>
+        </article>
+
+        <article class="download-card">
+          <div class="card-heading">
+            <div>
+              <h2>Ollama 0.40.2 MLX preview</h2>
+              <span class="build-meta">Published October 9, 2026 &middot; signed and notarized macOS DMG</span>
+            </div>
+            <span class="badge">Archived</span>
+          </div>
+
+          <dl class="details">
+            <div><dt>File</dt><dd>Ollama-0.40.2-40-gdb2f93e-mlx-preview-v0.40.2.dmg</dd></div>
+            <div><dt>Size</dt><dd>202.5 MB</dd></div>
+            <div><dt>SHA-256</dt><dd><code>1bc3a91853ba2e9d54f1dd1ee3948d778f2d756ceeb24139cf128f369162f49f</code></dd></div>
+            <div><dt>Upstream</dt><dd>Ollama v0.40.2 @ <code>b061384d90ff</code></dd></div>
+            <div><dt>Source</dt><dd><a href="https://github.com/pd95/ollama/tree/integration/mlx-preview-v0.40.2">integration v0.40.2</a> at <a href="https://github.com/pd95/ollama/commit/db2f93ec0d47a846beb5ec5e5ce264fa2f515e88">db2f93ec0d47</a></dd></div>
+            <div><dt>Build tag</dt><dd><a href="https://github.com/pd95/ollama/releases/tag/preview%2Fmlx-0.40.2-20261009">preview/mlx-0.40.2-20261009 @ 2b19d4f3</a></dd></div>
+            <div><dt>Changes</dt><dd><a href="https://github.com/ollama/ollama/compare/v0.40.2...pd95:ollama:2b19d4f34dd6f37e5983e329e673c2bb842c206e">compare v0.40.2...preview build</a></dd></div>
+            <div>
+              <dt>Highlights</dt>
+              <dd><span class="highlight-groups">
+                  <span class="highlight-group"><span class="highlight-label">Official Ollama v0.40.2</span><span>New since v0.40.1 preview: model listings select the preferred migrated model and hide downgrade guard tags, avoiding duplicate entries. Also includes Claude launch context and autocompaction fixes.</span></span>
+                  <span class="highlight-group"><span class="highlight-label">Desktop options in this build</span><span>The app remembers Chat or Apps as your home and whether the sidebar was open. Command-Q can hide the window while Ollama stays in the menu bar. It also includes a dedicated MLX-preview update check; switching to official Ollama remains a separate manual choice.</span></span>
+                  <span class="highlight-group"><span class="highlight-label">Included MLX preview capabilities</span><span>Native GPT-OSS runtime with validated thinking and tool calling; Apertus 1.0 text and Apertus 1.1 Mini runtimes (see the <a href="models.html">model caveats</a>)<br>
+                    Gemma 4 and Apertus 1.5 Omni image/audio with MP3, WebP, cancellation, and bounded media processing<br>
+                    Responses namespace tools, custom apply_patch compatibility, sparse tokenizer allocation, and desktop audio attachments.</span></span>
+              </span></dd>
+            </div>
+            <div><dt>Build-specific issues</dt><dd>This older build predates the <a href="https://github.com/pd95/ollama/issues/36">Apertus 1.5 image-memory fix</a> and the <a href="https://github.com/pd95/ollama/issues/37">duplicate Command-Q settings fix</a>.</dd></div>
+          </dl>
+
+          <a class="download-button" href="https://github.com/pd95/ollama/releases/download/preview%2Fmlx-0.40.2-20261009/Ollama-0.40.2-40-gdb2f93e-mlx-preview-v0.40.2.dmg">Download DMG</a>
+        </article>
+
+        <article class="download-card">
+          <div class="card-heading">
+            <div>
+              <h2>Ollama 0.40.1 MLX preview</h2>
+              <span class="build-meta">Published October 9, 2026 &middot; signed and notarized macOS DMG</span>
+            </div>
+            <span class="badge">Archived</span>
+          </div>
+
+          <dl class="details">
+            <div><dt>File</dt><dd>Ollama-0.40.1-37-g3e04ee2-mlx-preview-v0.40.1.dmg</dd></div>
+            <div><dt>Size</dt><dd>202.5 MB</dd></div>
+            <div><dt>SHA-256</dt><dd><code>8c87286fba055421055d57100eda423ef73771c8f32069b16140ad245f735c49</code></dd></div>
+            <div><dt>Upstream</dt><dd>Ollama v0.40.1 @ <code>cf2a313a2980</code></dd></div>
+            <div><dt>Source</dt><dd><a href="https://github.com/pd95/ollama/tree/integration/mlx-preview-v0.40.1">integration v0.40.1</a> at <a href="https://github.com/pd95/ollama/commit/3e04ee2494350fdfa54817a2e5631eea057f4ce3">3e04ee249435</a></dd></div>
+            <div><dt>Build tag</dt><dd><a href="https://github.com/pd95/ollama/releases/tag/preview%2Fmlx-0.40.1-20261009">preview/mlx-0.40.1-20261009 @ 860d0390</a></dd></div>
+            <div><dt>Changes</dt><dd><a href="https://github.com/ollama/ollama/compare/v0.40.1...pd95:ollama:860d0390b3630f93e79581989622772fe7f08d62">compare v0.40.1...preview build</a></dd></div>
+            <div>
+              <dt>Highlights</dt>
+              <dd><span class="expandable-field">
+                <span class="expandable-summary">v0.40.1 base with desktop preferences, GPT-OSS, Apertus, Gemma 4 media, and Responses tools.</span>
+                <span class="expandable-content"><span class="highlight-groups">
+                  <span class="highlight-group"><span class="highlight-label">Official Ollama v0.40.1</span><span>New since v0.34.4 preview: multimodal embeddings, updated MLX dependencies, lower model-lookup overhead, and fixes for GPU-idle latency.</span></span>
+                  <span class="highlight-group"><span class="highlight-label">Desktop options in this build</span><span>The app remembers Chat or Apps as your home and whether the sidebar was open. Command-Q can hide the window while Ollama stays in the menu bar. It also includes a dedicated MLX-preview update check; switching to official Ollama remains a separate manual choice.</span></span>
+                  <span class="highlight-group"><span class="highlight-label">Included MLX preview capabilities</span><span>Native GPT-OSS runtime with validated thinking and tool calling; Apertus 1.0 text and Apertus 1.1 Mini runtimes (see the <a href="models.html">model caveats</a>)<br>
+                    Gemma 4 and Apertus 1.5 Omni image/audio with MP3, WebP, cancellation, and bounded media processing<br>
+                    Responses namespace tools, custom apply_patch compatibility, sparse tokenizer allocation, and desktop audio attachments.</span></span>
+              </span></span>
+                <button class="expand-toggle" type="button" aria-expanded="false">Show more...</button>
+              </span></dd>
+            </div>
+          </dl>
+
+          <a class="download-button" href="https://github.com/pd95/ollama/releases/download/preview%2Fmlx-0.40.1-20261009/Ollama-0.40.1-37-g3e04ee2-mlx-preview-v0.40.1.dmg">Download DMG</a>
+        </article>
+
+        <article class="download-card">
+          <div class="card-heading">
+            <div>
               <h2>Ollama 0.34.4 MLX preview</h2>
               <span class="build-meta">Published September 27, 2026 &middot; signed and notarized macOS DMG</span>
             </div>

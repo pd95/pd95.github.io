@@ -61,11 +61,16 @@
         Apple's command line tools when they are missing.
       </p>
       <p>
-        Then install the build tools and download the Metal toolchain component:
+        The signed preview was built with Xcode 26.4.1 and its macOS 26.4 SDK.
+        Select that Xcode installation and download the Metal toolchain component.
       </p>
       <pre><code>brew install go cmake ninja node
-xcodebuild -downloadComponent MetalToolchain</code></pre>
+export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer
+xcodebuild -version
+xcodebuild -downloadComponent MetalToolchain
+export SDKROOT="$(xcrun --sdk macosx --show-sdk-path)"</code></pre>
       <p>
+        Adjust <code>DEVELOPER_DIR</code> to match your Xcode installation.
         The important requirements are an Apple Silicon macOS environment, Go,
         CMake 3.24 or newer, Ninja, Git from Apple's command line tools, npm for
         the app UI, and Apple's Metal toolchain.
@@ -80,17 +85,17 @@ xcodebuild -downloadComponent MetalToolchain</code></pre>
         tag records the source state used for a published preview.
       </p>
       <pre><code>git clone \
-  --branch preview/mlx-0.40.12-20261028 \
+  --branch preview/mlx-0.40.19-20261203 \
   https://github.com/pd95/ollama.git
 cd ollama</code></pre>
       <p>
         Current source branch:
-        <a href="https://github.com/pd95/ollama/tree/integration/mlx-preview-v0.40.12">
-          integration v0.40.12
+        <a href="https://github.com/pd95/ollama/tree/integration/mlx-preview-v0.40.19">
+          integration v0.40.19
         </a>.
         Current preview tag:
-        <a href="https://github.com/pd95/ollama/tree/preview/mlx-0.40.12-20261028">
-          preview/mlx-0.40.12-20261028
+        <a href="https://github.com/pd95/ollama/releases/tag/preview%2Fmlx-0.40.19-20261203">
+          preview/mlx-0.40.19-20261203
         </a>.
       </p>
     </article>
@@ -98,12 +103,11 @@ cd ollama</code></pre>
     <article>
       <h2>3. Build and run the server</h2>
       <p>
-        For a quick source test, build the local Ollama CLI/server binary with
-        CMake, then start the server from the source checkout.
+        Use the Darwin helper to build the Apple Silicon CLI and its MLX
+        libraries. Then start the server from the build output.
       </p>
-      <pre><code>cmake -B build .
-cmake --build build --parallel 8
-./ollama serve</code></pre>
+      <pre><code>./scripts/build_darwin.sh -a arm64 build
+./dist/darwin-arm64/ollama serve</code></pre>
       <p>
         Leave the server running in that terminal. Use another terminal for
         <code>ollama run</code>, <code>ollama create --experimental</code>, or
@@ -117,7 +121,8 @@ cmake --build build --parallel 8
         To build <code>dist/Ollama.app</code>, use the Darwin build helper. On
         Apple Silicon, the arm64-only build is the practical local path.
       </p>
-      <pre><code>./scripts/build_darwin.sh -a arm64 build app
+      <pre><code>npm ci --prefix app/ui/app
+PATH="$PWD/app/ui/app/node_modules/.bin:$PATH" ./scripts/build_darwin.sh -a arm64 build app
 open dist/Ollama.app</code></pre>
       <p>
         When <code>APPLE_IDENTITY</code> is not set, the helper ad hoc signs the
@@ -148,6 +153,10 @@ open dist/Ollama.app</code></pre>
           swiss-ai/Apertus-v1.5-8B
         </a>
         snapshot before importing it locally.
+      </p>
+      <p>
+        This preview also supports <a href="https://github.com/pd95/ollama/blob/bfc12b3b5124c3f0fa01085530a85606231e2a19/docs/capabilities/speech.mdx">original speech synthesis checkpoints</a>
+        and <a href="https://github.com/pd95/ollama/blob/bfc12b3b5124c3f0fa01085530a85606231e2a19/docs/api/openai-compatibility.mdx#native-qwen3-asr-and-word-timestamps">Qwen3-ASR and ForcedAligner checkpoints</a>.
       </p>
     </article>
 
