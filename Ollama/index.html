@@ -52,10 +52,42 @@
         <article class="download-card primary">
           <div class="card-heading">
             <div>
+              <h2>Ollama 0.40.21 MLX preview</h2>
+              <span class="build-meta">Published December 4, 2026 &middot; signed and notarized Apple Silicon DMG</span>
+            </div>
+            <span class="badge">Latest</span>
+          </div>
+
+          <dl class="details">
+            <div><dt>File</dt><dd>Ollama-0.40.21-45-gc2c2329-mlx-preview-v0.40.21.dmg</dd></div>
+            <div><dt>Size</dt><dd>170.4 MiB (178,643,972 bytes)</dd></div>
+            <div><dt>SHA-256</dt><dd><code>7a075ab6ea68bff57018000d87e5eba2c5d00379da91879ff18f4898fc50582d</code></dd></div>
+            <div><dt>Upstream</dt><dd>Ollama v0.40.21 @ <code>e0e730131950</code></dd></div>
+            <div><dt>Source</dt><dd><a href="https://github.com/pd95/ollama/tree/integration/mlx-preview-v0.40.21">integration v0.40.21</a> at <a href="https://github.com/pd95/ollama/commit/c2c2329c7deaba20c8042fe70fdd9ec24ad196d3">c2c2329c7dea</a></dd></div>
+            <div><dt>Build tag</dt><dd><a href="https://github.com/pd95/ollama/releases/tag/preview%2Fmlx-0.40.21-20261204">preview/mlx-0.40.21-20261204</a></dd></div>
+            <div><dt>Changes</dt><dd><a href="https://github.com/ollama/ollama/compare/v0.40.21...pd95:ollama:1ec868f41ba47c02dadef68686063cfa87d5831d">Compare official v0.40.21 with the preview build</a></dd></div>
+            <div>
+              <dt>Highlights</dt>
+              <dd><span class="highlight-groups">
+                  <span class="highlight-group"><span class="highlight-label">Official Ollama v0.40.21</span><span>A quick update from the v0.40.19 preview adds <a href="https://github.com/ollama/ollama/releases/tag/v0.40.20">Molmo 3 (4B and 8B)</a> with pointing and segmentation on Apple Silicon, and Alibaba’s <a href="https://github.com/ollama/ollama/releases/tag/v0.40.21">Qwen4-35B-A3B</a>.</span></span>
+                  <span class="highlight-group"><span class="highlight-label">Included MLX preview capabilities</span><span>
+                    Carries forward <a href="https://github.com/pd95/ollama/blob/c2c2329c7deaba20c8042fe70fdd9ec24ad196d3/docs/capabilities/speech.mdx">native speech synthesis</a> and <a href="https://github.com/pd95/ollama/blob/c2c2329c7deaba20c8042fe70fdd9ec24ad196d3/docs/api/openai-compatibility.mdx#native-qwen3-asr-and-word-timestamps">full WAV and MP3 transcription with word timestamps</a> from v0.40.19.<br>
+                    Includes GPT-OSS and Apertus runtimes, Gemma 4 and Apertus 1.5 image and audio, Responses namespace and custom apply_patch tools, and model-aware media attachments, thinking controls, and model information in the desktop app.
+                  </span></span>
+              </span></dd>
+            </div>
+          </dl>
+
+          <a class="download-button" href="https://github.com/pd95/ollama/releases/download/preview%2Fmlx-0.40.21-20261204/Ollama-0.40.21-45-gc2c2329-mlx-preview-v0.40.21.dmg">Download DMG</a>
+        </article>
+
+        <article class="download-card">
+          <div class="card-heading">
+            <div>
               <h2>Ollama 0.40.19 MLX preview</h2>
               <span class="build-meta">Published December 3, 2026 &middot; signed and notarized Apple Silicon DMG</span>
             </div>
-            <span class="badge">Latest</span>
+            <span class="badge">Previous</span>
           </div>
 
           <dl class="details">
@@ -68,13 +100,17 @@
             <div><dt>Changes</dt><dd><a href="https://github.com/ollama/ollama/compare/v0.40.19...pd95:ollama:bfc12b3b5124c3f0fa01085530a85606231e2a19">Compare official v0.40.19 with the preview source</a></dd></div>
             <div>
               <dt>Highlights</dt>
-              <dd><span class="highlight-groups">
+              <dd><span class="expandable-field">
+                <span class="expandable-summary">Native speech synthesis, complete-file transcription with word timestamps, and desktop improvements.</span>
+                <span class="expandable-content"><span class="highlight-groups">
                   <span class="highlight-group"><span class="highlight-label">Official Ollama v0.40.19</span><span>Since the v0.40.12 preview, official Ollama added concurrent generation on Apple Silicon, Inkling 2 Mini with faster Metal inference, and improved OpenAI API compatibility for sampler defaults, truncation, and tool schemas.</span></span>
                   <span class="highlight-group"><span class="highlight-label">Included MLX preview capabilities</span><span>
                     <a href="https://github.com/pd95/ollama/blob/bfc12b3b5124c3f0fa01085530a85606231e2a19/docs/capabilities/speech.mdx">Speech synthesis</a> with Qwen3-TTS, Kokoro, Voxtral TTS, and Chatterbox v3 and Turbo, plus a memory fix for repeated LFM3 Omni speech generation.<br>
                     <a href="https://github.com/pd95/ollama/blob/bfc12b3b5124c3f0fa01085530a85606231e2a19/docs/api/openai-compatibility.mdx#native-qwen3-asr-and-word-timestamps">Qwen3-ASR 0.6B and 1.7B with ForcedAligner</a> for long English and German WAV and MP3 recordings, with word timestamps across the recording, progress events, and streaming of finalized words.<br>
                     GPT-OSS and Apertus runtimes, Gemma 4 and Apertus 1.5 image and audio, Responses namespace and custom apply_patch tools, and model-aware media attachments, thinking controls, model information, and preview update preferences in the desktop app.
                   </span></span>
+              </span></span>
+                <button class="expand-toggle" type="button" aria-expanded="false">Show more...</button>
               </span></dd>
             </div>
           </dl>
@@ -115,36 +151,6 @@
           </dl>
 
           <a class="download-button" href="https://github.com/pd95/ollama/releases/download/preview%2Fmlx-0.40.12-20261028/Ollama-0.40.12-41-g8162aee-mlx-preview-v0.40.12.dmg">Download DMG</a>
-        </article>
-
-        <article class="download-card">
-          <div class="card-heading">
-            <div>
-              <h2>Ollama 0.40.7 MLX preview</h2>
-              <span class="build-meta">Published October 22, 2026 &middot; signed and notarized macOS DMG</span>
-            </div>
-            <span class="badge">Previous</span>
-          </div>
-
-          <dl class="details">
-            <div><dt>File</dt><dd>Ollama-0.40.7-37-g9493740-mlx-preview-v0.40.7.dmg</dd></div>
-            <div><dt>Size</dt><dd>209.6 MB (219,744,906 bytes)</dd></div>
-            <div><dt>SHA-256</dt><dd><code>8fe1d99758f868ea0e26f2c640f484aecce847e73e4699876e87178de955ac51</code></dd></div>
-            <div><dt>Upstream</dt><dd>Ollama v0.40.7 @ <code>2cd63f7a1503</code></dd></div>
-            <div><dt>Source</dt><dd><a href="https://github.com/pd95/ollama/tree/integration/mlx-preview-v0.40.7">integration v0.40.7</a> at <a href="https://github.com/pd95/ollama/commit/949374004c7454cf1d38b05639828854508db5b1">949374004c74</a></dd></div>
-            <div><dt>Build tag</dt><dd><a href="https://github.com/pd95/ollama/releases/tag/preview%2Fmlx-0.40.7-20261022">preview/mlx-0.40.7-20261022 @ 1e41f7d9</a></dd></div>
-            <div><dt>Changes</dt><dd><a href="https://github.com/ollama/ollama/compare/v0.40.7...pd95:ollama:1e41f7d979beb545c586136300f3075cc47ec70c">compare v0.40.7...preview build</a></dd></div>
-            <div>
-              <dt>Highlights</dt>
-              <dd><span class="highlight-groups">
-                  <span class="highlight-group"><span class="highlight-label">Official Ollama v0.40.7</span><span>Updated from v0.40.5 with improved Responses conversation continuation and streamed reasoning/tool ordering, plus upstream reliability fixes.</span></span>
-                  <span class="highlight-group"><span class="highlight-label">Refreshed preview integrations</span><span>All fifteen accepted feature streams are rebuilt on the official base, including the corrections from recent lightweight refreshes. Existing published model artifacts are retained.</span></span>
-                  <span class="highlight-group"><span class="highlight-label">Included MLX preview capabilities</span><span>GPT-OSS, Apertus 1.0 and Apertus 1.1 Mini runtimes; Gemma 4 and Apertus 1.5 image/audio APIs; Responses namespace and custom apply_patch tools; desktop audio, thinking controls, model information and substring search.</span></span>
-              </span></dd>
-            </div>
-          </dl>
-
-          <a class="download-button" href="https://github.com/pd95/ollama/releases/download/preview%2Fmlx-0.40.7-20261022/Ollama-0.40.7-37-g9493740-mlx-preview-v0.40.7.dmg">Download DMG</a>
         </article>
 
         <article class="download-card">
@@ -195,25 +201,25 @@
           <div><h2>Included Source Branches</h2><p>Functional feature branches included in the latest signed preview. Earlier release cards retain their own provenance links.</p></div>
           <div class="branch-list">
             <div class="branch-item"><div class="branch-heading"><strong>Responses tools and Ollama fixes</strong></div>
-              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/09e18334c52b2fa0335aa6272dfdced9bfc44161">MLX external reconfigure @ 09e1833</a> (<a href="https://github.com/pd95/ollama/pull/31">PR #31</a>)</span>
-              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/6267777adbad12c99ab28e180a1c521b7b1044a4">Darwin source overrides @ 6267777</a> (<a href="https://github.com/pd95/ollama/pull/28">PR #28</a>)</span>
-              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/bf5852b647185849e021cba136c4fcb3c6aeed09">MLX Metal install order @ bf5852b</a> (<a href="https://github.com/pd95/ollama/pull/29">PR #29</a>)</span>
-              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/1b951d29db88b576e559c90159f9dfc774bed8b9">Responses namespace tools @ 1b951d2</a> (<a href="https://github.com/pd95/ollama/pull/32">PR #32</a>; <a href="https://github.com/ollama/ollama/pull/16263">official Ollama PR #16263</a>)</span>
-              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/d1caa5d5b716d4d34e5e5b89915b4fb75f11eebe">Custom apply_patch transport @ d1caa5d</a> (<a href="https://github.com/pd95/ollama/pull/10">PR #10</a>)</span>
-              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/6d96e94b584d1268143dd3c4f7fc5e110cde8f4c">Gemma 4 tool-call safety @ 6d96e94</a> (<a href="https://github.com/pd95/ollama/pull/12">PR #12</a>)</span>
-              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/3c631ed233898a20b98590c44dca2ecda20236c2">Sparse tokenizer allocation @ 3c631ed</a> (<a href="https://github.com/pd95/ollama/pull/13">PR #13</a>)</span>
+              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/0f702a932d3efccef00f0078631d01cce8fab940">MLX external reconfigure @ 0f702a9</a> (<a href="https://github.com/pd95/ollama/pull/31">PR #31</a>)</span>
+              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/4e1667c49850d0d4c5a4822b421b8f63b448492d">Darwin source overrides @ 4e1667c</a> (<a href="https://github.com/pd95/ollama/pull/28">PR #28</a>)</span>
+              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/1df0ec71af8bdac091c629f0809c1439f31da9e4">MLX Metal install order @ 1df0ec7</a> (<a href="https://github.com/pd95/ollama/pull/29">PR #29</a>)</span>
+              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/6a03f66059db0e345be23217fd422b81636de0bb">Responses namespace tools @ 6a03f66</a> (<a href="https://github.com/pd95/ollama/pull/32">PR #32</a>; <a href="https://github.com/ollama/ollama/pull/16263">official Ollama PR #16263</a>)</span>
+              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/29c0ebedffdf8b8ed60fa22f1ff04b626198930d">Custom apply_patch transport @ 29c0ebe</a> (<a href="https://github.com/pd95/ollama/pull/10">PR #10</a>)</span>
+              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/dbfbb6580b8f8b220659badcaabfebc92b3899cb">Gemma 4 tool-call safety @ dbfbb65</a> (<a href="https://github.com/pd95/ollama/pull/12">PR #12</a>)</span>
+              <span class="branch-link"><a href="https://github.com/pd95/ollama/commit/301f5568cebacc2c699117819ffda879ee17453c">Sparse tokenizer allocation @ 301f556</a> (<a href="https://github.com/pd95/ollama/pull/13">PR #13</a>)</span>
             </div>
-            <div class="branch-item"><div class="branch-heading"><strong>GPT-OSS</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/19">PR #19</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/785e79c9ec6a061a31d911cb5f513522bedf5b7e">GPT-OSS @ 785e79c</a></div>
-            <div class="branch-item"><div class="branch-heading"><strong>Apertus 1.0</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/6">PR #6</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/6de0e52dcd56035d16bef98f93f0400100878523">Apertus 1.0 @ 6de0e52</a></div>
-            <div class="branch-item"><div class="branch-heading"><strong>Media hardening</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/23">PR #23</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/d1655ea099411c2f61f98905d21dd71758728550">Media hardening @ d1655ea</a></div>
-            <div class="branch-item"><div class="branch-heading"><strong>Desktop audio attachments</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/30">PR #30</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/262b19b861f6a52bd7606195a53cd15d4efd640a">Desktop audio attachments @ 262b19b</a></div>
-            <div class="branch-item"><div class="branch-heading"><strong>Apertus 1.5 Omni</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/33">PR #33</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/8d3cd7c3728ab0e0278a3655c1a3dc7f27853de2">Apertus 1.5 Omni @ 8d3cd7c</a></div>
-            <div class="branch-item"><div class="branch-heading"><strong>Apertus 1.1 Mini</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/25">PR #25</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/3d2031c296d79ca04d5de003a6355aecc850f7cb">Apertus 1.1 Mini @ 3d2031c</a></div>
-            <div class="branch-item"><div class="branch-heading"><strong>Desktop thinking controls</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/46">PR #46</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/c3ad600ab02413d8d2b4f82749d870d8995971a0">Desktop thinking controls @ c3ad600</a></div>
-            <div class="branch-item"><div class="branch-heading"><strong>Model capabilities and search</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/47">PR #47</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/b819e2783e65fd2f413a4ec2f4068a72468fae5a">Model capabilities and search @ b819e27</a></div>
-            <div class="branch-item"><div class="branch-heading"><strong>LFM3 Omni speech memory</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/50">PR #50</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/a9073bfadd0f0fd10e06eaf8feb11f9ef629c849">LFM3 Omni speech memory @ a9073bf</a></div>
-            <div class="branch-item"><div class="branch-heading"><strong>Native text-to-speech</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/48">PR #48</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/d8b7dabe388c4f7b0a54b2f7a059e5989c5173bf">Native text-to-speech @ d8b7dab</a></div>
-            <div class="branch-item"><div class="branch-heading"><strong>Qwen3-ASR and ForcedAligner</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/49">PR #49</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/bfc12b3b5124c3f0fa01085530a85606231e2a19">Qwen3-ASR and ForcedAligner @ bfc12b3</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>GPT-OSS</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/19">PR #19</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/02610aeab7bb894976b4e6fbc88aecd3eafe82f8">GPT-OSS @ 02610ae</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>Apertus 1.0</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/6">PR #6</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/8265976d379944f379a0342fb357eab4ab941362">Apertus 1.0 @ 8265976</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>Media hardening</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/23">PR #23</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/024df847b7602e46d250b1c900d24784e1f861db">Media hardening @ 024df84</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>Desktop audio attachments</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/30">PR #30</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/c84add18ef6d51fff404fe8d749657d2d369a4de">Desktop audio attachments @ c84add1</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>Apertus 1.5 Omni</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/33">PR #33</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/07282d311cdda876004aff5dc4e1ecd4a17c764a">Apertus 1.5 Omni @ 07282d3</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>Apertus 1.1 Mini</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/25">PR #25</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/3695272f96bbafb84ae40190260ccf4441c83071">Apertus 1.1 Mini @ 3695272</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>Desktop thinking controls</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/46">PR #46</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/fd0a79ae7fdc096299f877ab06563e5cab6d0ec0">Desktop thinking controls @ fd0a79a</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>Model capabilities and search</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/47">PR #47</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/214bda1c849f453bc158d17137641fb0eb03c799">Model capabilities and search @ 214bda1</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>LFM3 Omni speech memory</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/50">PR #50</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/9e6599c9caee8a188defe8c06a4f11e130cd37fe">LFM3 Omni speech memory @ 9e6599c</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>Native text-to-speech</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/48">PR #48</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/6ffdffc6051a43fa7c77dd1bbc219a7128e599e2">Native text-to-speech @ 6ffdffc</a></div>
+            <div class="branch-item"><div class="branch-heading"><strong>Qwen3-ASR and ForcedAligner</strong><a class="branch-status" href="https://github.com/pd95/ollama/pull/49">PR #49</a></div><a class="branch-link" href="https://github.com/pd95/ollama/commit/c2c2329c7deaba20c8042fe70fdd9ec24ad196d3">Qwen3-ASR and ForcedAligner @ c2c2329</a></div>
           </div>
         </aside>
 
