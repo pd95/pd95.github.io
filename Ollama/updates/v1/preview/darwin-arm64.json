@@ -3,16 +3,16 @@
   "source": "mlx-preview",
   "channel": "preview",
   "repository": "pd95/ollama",
-  "marketing_version": "0.40.22",
-  "build_version": "40.22.1",
-  "release_tag": "preview/mlx-0.40.22-20261212",
-  "release_page_url": "https://github.com/pd95/ollama/releases/tag/preview%2Fmlx-0.40.22-20261212",
+  "marketing_version": "0.40.23",
+  "build_version": "40.23.1",
+  "release_tag": "preview/mlx-0.40.23-20261217",
+  "release_page_url": "https://github.com/pd95/ollama/releases/tag/preview%2Fmlx-0.40.23-20261217",
   "platform": "darwin",
   "architecture": "arm64",
   "asset": {
     "name": "Ollama-darwin.zip",
-    "url": "https://github.com/pd95/ollama/releases/download/preview%2Fmlx-0.40.22-20261212/Ollama-darwin.zip",
-    "size_bytes": 178823428,
-    "sha256": "6c7823a64736ece249eacc6080164a4b1f54a1aebc57a5833236041c731e09fc"
+    "url": "https://github.com/pd95/ollama/releases/download/preview%2Fmlx-0.40.23-20261217/Ollama-darwin.zip",
+    "size_bytes": 179111974,
+    "sha256": "8fea83f9f553582f6d325975c861c6cb8e21a1db298d933481714cbf7dee2293"
   }
 }

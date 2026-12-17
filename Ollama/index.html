@@ -52,10 +52,42 @@
         <article class="download-card primary">
           <div class="card-heading">
             <div>
+              <h2>Ollama 0.40.23 MLX preview</h2>
+              <span class="build-meta">Published December 17, 2026 &middot; signed and notarized Apple Silicon DMG</span>
+            </div>
+            <span class="badge">Latest</span>
+          </div>
+
+          <dl class="details">
+            <div><dt>File</dt><dd>Ollama-0.40.23-48-gfd3867a-mlx-preview-v0.40.23.dmg</dd></div>
+            <div><dt>Size</dt><dd>172.3 MiB (180,655,766 bytes)</dd></div>
+            <div><dt>SHA-256</dt><dd><code>3724b81b7160205cb3780b59b2b359c3efb742a29746b360a1e1b71c22c7200c</code></dd></div>
+            <div><dt>Upstream</dt><dd>Ollama v0.40.23 @ <code>eaa0a17dfbf</code></dd></div>
+            <div><dt>Source</dt><dd><a href="https://github.com/pd95/ollama/tree/integration/mlx-preview-v0.40.23">integration v0.40.23</a> at <a href="https://github.com/pd95/ollama/commit/fd3867ab55bbc7c65a8040e0e05830092f06997f">fd3867ab55b</a></dd></div>
+            <div><dt>Build tag</dt><dd><a href="https://github.com/pd95/ollama/releases/tag/preview%2Fmlx-0.40.23-20261217">preview/mlx-0.40.23-20261217</a></dd></div>
+            <div><dt>Changes</dt><dd><a href="https://github.com/ollama/ollama/compare/v0.40.23...pd95:ollama:8b550335d133d3142bb647174e348cc2ae9deb16">Compare official v0.40.23 with the preview build</a></dd></div>
+            <div>
+              <dt>Highlights</dt>
+              <dd><span class="highlight-groups">
+                  <span class="highlight-group"><span class="highlight-label">Official Ollama v0.40.23</span><span>Since the v0.40.22 preview, official Ollama adds Clef 2 on Apple Silicon and local Nemotron 3.5 Decision 8B support, improves Qwen inference on Apple Silicon, and reports interrupted GGUF replies as errors. The desktop app carries forward v0.40.22’s chat improvements. <a href="https://github.com/ollama/ollama/releases/tag/v0.40.23">Official release notes</a></span></span>
+                  <span class="highlight-group"><span class="highlight-label">Included MLX preview capabilities</span><span>
+                    Conversation paging after model switches or Ollama restarts, GPT-OSS and Apertus runtimes, and Gemma 4 and Apertus 1.5 image and audio inputs.<br>
+                    <a href="https://github.com/pd95/ollama/blob/fd3867ab55bbc7c65a8040e0e05830092f06997f/docs/capabilities/speech.mdx">Native speech synthesis</a>, <a href="https://github.com/pd95/ollama/blob/fd3867ab55bbc7c65a8040e0e05830092f06997f/docs/api/openai-compatibility.mdx#native-qwen3-asr-and-word-timestamps">Qwen3-ASR word timestamps</a>, and Chat and Responses API tool calling.
+                  </span></span>
+              </span></dd>
+            </div>
+          </dl>
+
+          <a class="download-button" href="https://github.com/pd95/ollama/releases/download/preview%2Fmlx-0.40.23-20261217/Ollama-0.40.23-48-gfd3867a-mlx-preview-v0.40.23.dmg">Download DMG</a>
+        </article>
+
+        <article class="download-card">
+          <div class="card-heading">
+            <div>
               <h2>Ollama 0.40.22 MLX preview</h2>
               <span class="build-meta">Published December 12, 2026 &middot; signed and notarized Apple Silicon DMG</span>
             </div>
-            <span class="badge">Latest</span>
+            <span class="badge">Previous</span>
           </div>
 
           <dl class="details">
@@ -69,7 +101,7 @@
             <div>
               <dt>Highlights</dt>
               <dd><span class="highlight-groups">
-                  <span class="highlight-group"><span class="highlight-label">Official Ollama v0.40.22</span><span>Since the v0.40.21 preview, Ollama adds <a href="https://github.com/ollama/ollama/releases/tag/v0.40.22">conversation paging</a>. MLX can save conversation state locally and reuse a matching prefix after switching models or restarting Ollama.</span></span>
+                  <span class="highlight-group"><span class="highlight-label">Official Ollama v0.40.22</span><span>Since the v0.40.21 preview, Ollama adds <a href="https://github.com/ollama/ollama/releases/tag/v0.40.22">conversation paging</a>. MLX can save conversation state locally and reuse a matching prefix after switching models or restarting Ollama. The desktop app renders long chat histories in batches as you scroll and reports interrupted replies.</span></span>
                   <span class="highlight-group"><span class="highlight-label">Included MLX preview capabilities</span><span>
                     Carries forward <a href="https://github.com/pd95/ollama/blob/e72319ab5a09893eea5b266d4d0cd85cb3f3165e/docs/capabilities/speech.mdx">native speech synthesis</a> and <a href="https://github.com/pd95/ollama/blob/e72319ab5a09893eea5b266d4d0cd85cb3f3165e/docs/api/openai-compatibility.mdx#native-qwen3-asr-and-word-timestamps">full WAV and MP3 transcription with word timestamps</a> from v0.40.19.<br>
                     Includes GPT-OSS and Apertus runtimes, Gemma 4 and Apertus 1.5 image and audio, Responses namespace and custom apply_patch tools, and model-aware media attachments, thinking controls, and model information in the desktop app.
